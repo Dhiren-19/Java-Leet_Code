@@ -1,0 +1,14 @@
+public class moveZeroes {
+    public void moveZero(int[] nums) {
+        int insertPos = 0; // next slot for a non-zero element
+
+        for (int i = 0; i < nums.length; i++) {
+            if (nums[i] != 0) {
+                int temp = nums[insertPos];
+                nums[insertPos] = nums[i];
+                nums[i] = temp;
+                insertPos++;
+            }
+        }
+    }
+}
